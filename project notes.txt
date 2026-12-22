@@ -1,0 +1,9 @@
+Project Notes – Fictional Company Accounts
+Project Purpose: 
+This repository is created for organizing accounting coursework and maintaining project documentation for a fictional company.
+
+Planned Activities:
+1. Prepare accounting records using fictional data.
+2. Develop practice financial statements.
+3. Organize accounting templates.
+4. Maintain project documentation.
